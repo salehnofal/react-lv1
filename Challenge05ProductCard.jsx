@@ -1,5 +1,6 @@
 import Section from '../components/Section.jsx';
 
+
 function ProductCard({ name, price, image, category, inStock }) {
   return (
     <article className="product-card">
@@ -18,9 +19,9 @@ function ProductCard({ name, price, image, category, inStock }) {
 
 export default function Challenge05ProductCard() {
   const products = [
-    { id: 1, name: 'Laptop', price: 1200, image: "./images/laptop.jpg", category: 'Computers', inStock: true },
-    { id: 2, name: 'Mouse', price: 40, image: "./images/mouse.jpg", category: 'Accessories', inStock: true },
-    { id: 3, name: 'Keyboard', price: 90, image: "./images/keyboard.jpg", category: 'Accessories', inStock: false }
+    { id: 1, name: 'Laptop', price: 1200, image: "./src/images/laptop.jpg", category: 'Computers', inStock: true },
+    { id: 2, name: 'Mouse', price: 40, image: "./src/images/mouse.jpg", category: 'Accessories', inStock: true },
+    { id: 3, name: 'Keyboard', price: 90, image: "./src/images/keyboard.jpg", category: 'Accessories', inStock: false }
   ];
 
   return (
